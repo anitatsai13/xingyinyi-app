@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="color-scheme" content="dark">
 <title>形音義辨識 ｜ 114 國中國文（二下）</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#9a3b2e">
@@ -13,18 +14,19 @@
 <script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script>
 <style>
 :root{
-  --bg:#f5efe4; --paper:#fffdf8; --ink:#33302b; --sub:#7a7264;
-  --line:#e4dccb; --brand:#9a3b2e; --brand2:#c2603f; --gold:#b8893b;
-  --ok:#2f7d52; --okbg:#e7f4ec; --bad:#b23a36; --badbg:#fbe9e7;
-  --yin:#1d6fae; --yinsoft:#5b97c0; --hl:#b8400f; --cur:#a7782a;
-  --shadow:0 2px 10px rgba(80,60,30,.08);
+  color-scheme:dark;
+  --bg:#0f172a; --paper:#1e293b; --ink:#f1f5f9; --sub:#94a3b8;
+  --line:#334155; --brand:#f87171; --brand2:#fb923c; --gold:#fbbf24;
+  --ok:#4ade80; --okbg:#0e2e20; --bad:#f87171; --badbg:#36171d;
+  --yin:#60a5fa; --yinsoft:#93c5fd; --hl:#fb923c; --cur:#fbbf24;
+  --shadow:0 2px 10px rgba(0,0,0,.35);
   --kai:"DFKai-SB","BiauKai","Kaiti TC","KaiTi","STKaiti",serif;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif;line-height:1.7;font-size:17px}
 .wrap{max-width:820px;margin:0 auto;padding:0 14px 90px}
-header{position:sticky;top:0;z-index:20;background:linear-gradient(180deg,#fbf6ec,#f5efe4);border-bottom:1px solid var(--line);padding:10px 14px 8px;backdrop-filter:saturate(1.2) blur(4px)}
+header{position:sticky;top:0;z-index:20;background:rgba(15,23,42,.92);border-bottom:1px solid var(--line);padding:10px 14px 8px;backdrop-filter:saturate(1.2) blur(8px)}
 .htitle{display:flex;align-items:baseline;gap:8px;max-width:820px;margin:0 auto}
 .htitle b{font-size:20px;color:var(--brand);letter-spacing:1px}
 .htitle span{font-size:12.5px;color:var(--sub)}
@@ -166,6 +168,10 @@ h2.les small{color:var(--sub);font-weight:400;font-size:12px}
 .sfoot .next{margin-top:0;flex:1 1 180px;padding:10px}
 .sfoot .btn{flex:0 0 auto}
 @media(max-width:560px){.vles{padding-left:8px}}
+.gtbl th,.gnotes,.opt,.tag,.acct input,.chip,.vtog{background:#253349;color:var(--ink)}
+.gtbl .gtip td{background:#33260b;color:#fcd34d}
+.chip.qunit{background:#36171d;color:var(--brand);border-color:#7f1d1d}
+.chip.qunit.part{background:#4c1d24}
 </style>
 </head>
 <body>
