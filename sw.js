@@ -1,5 +1,5 @@
-const CACHE="xingyinyi-v16";
-const CORE=["./","./index.html","./manifest.webmanifest","./icon.svg"];
+const CACHE="xingyinyi-v17";
+const CORE=["./","./index.html","./manifest.webmanifest","./icon.svg","./site-ai.js"];
 self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:"reload"})))).catch(()=>{}));});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 // 網頁本體走「網路優先」：有網路就拿最新版並更新快取，離線才用快取；其他檔案維持快取優先
